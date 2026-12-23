@@ -1,0 +1,1 @@
+# atat-rk-ve-sanat-anlay-
